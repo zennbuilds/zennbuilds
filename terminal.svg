@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292">
+<title>zennbuilds — Linux desktops and developer tools</title>
+<defs>
+ <linearGradient id="ink" x2="0" y2="1"><stop stop-color="#88f1cf"/><stop offset="1" stop-color="#91adff"/></linearGradient>
+ <style>text{font-family:'DejaVu Sans Mono',monospace;font-size:18px;fill:#e2e8fa}.accent{fill:#88f1cf}.muted{fill:#a3afca}.tag{fill:#bdaaff;font-weight:bold}</style>
+</defs>
+<rect width="900" height="292" rx="16" fill="#101620"/>
+<path d="M0 42H900" stroke="#293447"/>
+<circle cx="25" cy="21" r="5" fill="#f39499"/><circle cx="44" cy="21" r="5" fill="#f1cc86"/><circle cx="63" cy="21" r="5" fill="#88e3c2"/>
+<text x="450" y="27" text-anchor="middle" class="muted" style="font-size:15px">zennbuilds@kanso: ~</text>
+<text x="28" y="79"><tspan class="accent">❯</tspan><tspan dx="12">fastfetch</tspan></text>
+<g fill="url(#ink)" transform="translate(30 116) scale(12)">
+<path d="M0 0h6v2H5v1H4v1H3v1H2v1h4v2H0V6h1V5h1V4h1V3h1V2H0Z M7 0h6v2H9v1h3v2H9v1h4v2H7Z"/>
+<path id="n" d="M14 0h2v1h1v1h1v1h1V0h2v8h-2V6h-1V5h-1V4h-1v4h-2Z"/>
+<path d="M22 0h2v1h1v1h1v1h1V0h2v8h-2V6h-1V5h-1V4h-1v4h-2Z"/>
+</g>
+<text x="430" y="113" class="accent" style="font-weight:bold;font-size:22px">zennbuilds</text>
+<text x="430" y="147" class="tag">role</text><text x="519" y="147">Computer science student</text>
+<text x="430" y="178" class="tag">focus</text><text x="519" y="178">Linux desktops &amp; developer tools</text>
+<text x="430" y="209" class="tag">stack</text><text x="519" y="209">Rust · Python · Java · C</text>
+<text x="28" y="263" class="accent">❯</text><rect x="51" y="246" width="10" height="20" fill="#88f1cf"/>
+</svg>
