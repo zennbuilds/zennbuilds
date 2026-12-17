@@ -20,4 +20,5 @@ A PIC16F84 emulator that lets you step through instructions and watch the regist
 
 ### `❯ cat ~/interests`
 
-I like computers, pretending to be a philosopher, and lifting things. And I like trying.
+I like computers, motorsport, pretending to be a philosopher, and lifting things.
+And I like trying.
