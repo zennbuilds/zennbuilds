@@ -14,7 +14,7 @@ It has a custom shell, cool themes, a live ISO you can boot from a USB stick and
 The companion tool for trying out and developing Kanso OS without touching your main system.
 Boot Kanso OS in a VM with one command, or spin up lightweight headless sandboxes for fast UI testing across Linux, Windows, and macOS.
 
-[Try Kanso OS](https://github.com/zennbuilds/kanso-lab#try-kanso-os-in-a-vm-kanso-try) · [Latest Release](https://github.com/zennbuilds/kanso-lab/releases/latest)
+[kanso-try instructions](https://github.com/zennbuilds/kanso-lab#try-kanso-os-in-a-vm-kanso-try) · [Latest Release](https://github.com/zennbuilds/kanso-lab/releases/latest)
 
 ---
 
